@@ -139,13 +139,20 @@ nav a:hover {
 
     position: relative;
     overflow: hidden;
+}
 
-    background: linear-gradient(
-        105deg,
-        rgba(8, 5, 5, 0.85) 0%,
-        rgba(12, 8, 8, 0.5) 45%,
-        rgba(10, 10, 8, 0.2) 100%
-    );
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            105deg,
+            rgba(8, 5, 5, 0.92) 0%,
+            rgba(12, 8, 8, 0.75) 40%,
+            rgba(10, 10, 8, 0.55) 100%
+        ),
+        url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIf9vGv4K2rR5dRzQkeXi_X1NYTfDWa1PiMBrZUYrsya9Hozc2ktrXK3c&s=10') center/cover no-repeat;
+    z-index: 0;
 }
 
 .hero-contenido {
@@ -371,36 +378,20 @@ button:hover {
 
 .producto-img {
     height: 210px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    font-size: 80px;
-
-    background: radial-gradient(
-        circle,
-        #1e1515,
-        #0e0c0c 75%
-    );
-
+    overflow: hidden;
     border-bottom: 1px solid #2a1a1a;
+    background: #0e0c0c;
 }
 
-.ps5 {
-    background: radial-gradient(circle, #1a1218, #0e0c0c 75%);
+.producto-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
 }
 
-.xbox {
-    background: radial-gradient(circle, #121a12, #0e0c0c 75%);
-}
-
-.nintendo {
-    background: radial-gradient(circle, #1a1212, #0e0c0c 75%);
-}
-
-.ps4 {
-    background: radial-gradient(circle, #151218, #0e0c0c 75%);
+.producto:hover .producto-img img {
+    transform: scale(1.08);
 }
 
 .producto-info {
@@ -457,10 +448,22 @@ button:hover {
     position: relative;
     overflow: hidden;
 
-    background: rgba(10, 6, 6, 0.6);
-
     border-top: 1px solid #3a1515;
     border-bottom: 1px solid #3a1515;
+}
+
+.gta-bg {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(10, 6, 6, 0.85) 0%,
+            rgba(10, 6, 6, 0.7) 50%,
+            rgba(10, 6, 6, 0.9) 100%
+        ),
+        url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGYMCXRCCiG7yWc_BS4Jl1eK-vqTQiEUdE5HCUODeknQ&s=10') center/cover no-repeat;
+    z-index: 0;
 }
 
 .gta-contenido {
@@ -531,59 +534,19 @@ button:hover {
 
 .portada {
     height: 250px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-
-    font-size: 28px;
-    font-weight: 900;
-    line-height: 1.15;
-
-    text-shadow: 0 3px 12px #000;
-    color: #d0c8c0;
+    overflow: hidden;
+    position: relative;
 }
 
-.gta-portada {
-    background: linear-gradient(
-        155deg,
-        #2a1010,
-        #4a1515,
-        #1a0c0c
-    );
+.portada img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
 }
 
-.gta-portada span {
-    font-size: 60px;
-    color: #c9b8b0;
-}
-
-.cod-portada {
-    background: linear-gradient(
-        155deg,
-        #121212,
-        #2a2a2a,
-        #0e0e0e
-    );
-}
-
-.red-portada {
-    background: linear-gradient(
-        155deg,
-        #1a0c08,
-        #3a2010,
-        #120a06
-    );
-}
-
-.fifa-portada {
-    background: linear-gradient(
-        155deg,
-        #0c1018,
-        #1a2030,
-        #0a0c12
-    );
+.juego:hover .portada img {
+    transform: scale(1.1);
 }
 
 .juego h3 {
